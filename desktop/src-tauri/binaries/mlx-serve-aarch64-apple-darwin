@@ -1,0 +1,9 @@
+#!/bin/sh
+set -eu
+
+binary_dir=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
+runtime="$binary_dir/../Resources/mlx-serve-runtime/mlx-serve"
+if [ ! -x "$runtime" ]; then
+  runtime="$binary_dir/../resources/mlx-serve-runtime/mlx-serve"
+fi
+exec "$runtime" "$@"

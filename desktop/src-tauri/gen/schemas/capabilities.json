@@ -1,0 +1,1 @@
+{"main-window":{"identifier":"main-window","description":"Capabilities for the NovelCast production window","local":true,"windows":["main"],"permissions":["core:default","dialog:allow-open"]}}

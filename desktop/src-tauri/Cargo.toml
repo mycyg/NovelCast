@@ -1,0 +1,26 @@
+[package]
+name = "novelcast-desktop"
+version = "0.1.0"
+description = "Local-first novel-to-audio-drama production studio"
+authors = ["NovelCast Contributors"]
+license = "MIT"
+repository = "https://github.com/mycyg/NovelCast"
+edition = "2021"
+
+[lib]
+name = "novelcast_desktop_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+keyring = { version = "3.6", features = ["apple-native"] }
+libc = "0.2"
+rand = "0.9"
+reqwest = { version = "0.12", default-features = false, features = ["json", "rustls-tls"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tauri = { version = "2", features = [] }
+tauri-plugin-dialog = "2"
+tokio = { version = "1", features = ["sync"] }
