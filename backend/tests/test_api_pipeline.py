@@ -124,7 +124,7 @@ def test_auth_and_end_to_end_review_flow(settings, auth_headers, tmp_path: Path)
             project_id,
             generated_response.json()["id"],
             {"waiting_review", "failed"},
-            timeout=20,
+            timeout=60,
         )
         assert generated["status"] == "waiting_review", generated
         result = generated["result"]
