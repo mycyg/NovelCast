@@ -1253,6 +1253,7 @@ dependencies = [
 
 [package.optional-dependencies]
 dev = [
+    { name = "modelscope-hub", marker = "platform_machine != 'arm64' or sys_platform != 'darwin'" },
     { name = "pytest" },
     { name = "pytest-asyncio" },
     { name = "pytest-cov" },
@@ -1276,6 +1277,7 @@ requires-dist = [
     { name = "mlx-audio", extras = ["server", "tts"], marker = "platform_machine == 'arm64' and sys_platform == 'darwin'", specifier = ">=0.5,<0.6" },
     { name = "mlx-lm", marker = "platform_machine == 'arm64' and sys_platform == 'darwin'", specifier = ">=0.31,<0.32" },
     { name = "modelscope-hub", marker = "platform_machine == 'arm64' and sys_platform == 'darwin'", specifier = ">=0.2,<0.3" },
+    { name = "modelscope-hub", marker = "(platform_machine != 'arm64' and extra == 'dev') or (sys_platform != 'darwin' and extra == 'dev')", specifier = ">=0.2,<0.3" },
     { name = "numpy", specifier = ">=1.26" },
     { name = "onnxruntime", specifier = ">=1.20,<2" },
     { name = "pydantic", specifier = ">=2.9" },

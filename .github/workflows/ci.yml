@@ -38,4 +38,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: dtolnay/rust-toolchain@stable
+      - name: Create sidecar placeholder for metadata validation
+        run: |
+          touch desktop/src-tauri/binaries/novelcast-backend-aarch64-apple-darwin
+          chmod +x desktop/src-tauri/binaries/novelcast-backend-aarch64-apple-darwin
       - run: cargo check --manifest-path desktop/src-tauri/Cargo.toml

@@ -39,6 +39,7 @@ dependencies = [
 
 [project.optional-dependencies]
 dev = [
+  "modelscope-hub>=0.2,<0.3; platform_system != 'Darwin' or platform_machine != 'arm64'",
   "pytest>=8.3",
   "pytest-asyncio>=0.24",
   "pytest-cov>=5.0",
